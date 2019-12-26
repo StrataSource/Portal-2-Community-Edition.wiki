@@ -1,1 +1,1 @@
-# Welcome to the Portal-2-Enhanced wiki!
+# Portal 2: Enhanced Wiki
