@@ -2,4 +2,4 @@
 
 Welcome to the wiki! 
 
-So far, there is nothing here. We'll fill this in once we have some content ready!
+Everything about P2CE should be documented here in a central knowledge base. Pages are authored by the devs but community contributions are welcome too
