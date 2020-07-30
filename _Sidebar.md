@@ -1,4 +1,4 @@
-[[Home]]
+### [[Home]]
 <details><summary>Modding</summary>
 
 * [[Chaos Source]]  
