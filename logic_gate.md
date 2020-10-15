@@ -1,1 +1,0 @@
-`logic_gate` is a P2CE exclusive logic entity. The full documentation is available on the Valve Developer Community Wiki [here](https://developer.valvesoftware.com/wiki/Logic_gate_(Entity))
