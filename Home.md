@@ -2,4 +2,12 @@
 
 Welcome to the wiki! 
 
-Everything about P2CE should be documented here in a central knowledge base. Pages are authored by the devs but community contributions are welcome too
+This wiki documents all of the new feature and changes that come with Portal 2: Community Edition. Pages are primarily authored by the developers but community contributions are welcome too.
+
+## Creating a mod
+
+A guide on how to create your own P2CE mod can be found here: [[Mod creation]]
+
+## Entities
+
+New entities and changes to existing ones may not be documented here, so please refer to the [Valve Developer Community Wiki](https://developer.valvesoftware.com/wiki/Main_Page).
