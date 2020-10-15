@@ -2,7 +2,7 @@ Making a mod for P2CE works a bit differently to normal sourcemods. Every P2CE m
 
 ## SDK Launcher
 
-The [Sdk Launcher](https://github.com/ChaosInitiative/SDKLauncher) can be used to set up this entire mod scaffold automatically.
+The [SDK Launcher](https://github.com/ChaosInitiative/SDKLauncher) can be used to set up this entire mod scaffold automatically.
 
 ## Creating the mod wrapper
 The mod wrapper creation python script located at `steamapps/common/Portal 2 Community Edition/sdk_tools/newmod.py` can be used to quickly set up a boilerplate mod wrapper. (Requires python version 3!)
