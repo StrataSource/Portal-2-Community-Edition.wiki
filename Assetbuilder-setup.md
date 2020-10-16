@@ -27,7 +27,13 @@ The `assets.json` file is the configuration file for your assetbuilder build pro
 ```json
 {
     "defaults": {
-    	
+        "project": "your_mod_name",
+        "bin_appid": "440000",
+        "build_order": [
+            "sub:copymaterials",
+            "ast:all",
+            "sub:vpk"
+        ]
     },
     "assets": [
         {
@@ -35,23 +41,25 @@ The `assets.json` file is the configuration file for your assetbuilder build pro
             "files": "your_mod_name/models/**/*.mc"
         }
     ],
-    "subsystems": [
-        {
+    "subsystems": {
+        "copymaterials": {
         	"module": "assetbuilder.subsystems.syncfolder",
         	"options": {
         		"from": "$(path.content)/your_mod_name/materials",
-        		"to": "$(path.game)/your_mod_name/materials"
+        		"to": "$(path.game)/your_mod_name/materials",
+                "files": ["**/*"],
+                "delete": true
         	}
         },
-        {
+        "vpk": {
             "module": "assetbuilder.subsystems.vpk",
             "options": {
 
                 "packfiles": [
                     {
                         "prefix": "pak01",
-                        "folder": "your_mod_name",
-                        "include": [
+                        "input": "$(path.game)/your_mod_name",
+                        "files": [
                             "cfg/config_default.cfg",
                             "cfg/moddefaults*.txt",
                             "cfg/modsettings.cfg",
@@ -74,7 +82,7 @@ The `assets.json` file is the configuration file for your assetbuilder build pro
                 ]
             }
         }
-    ]
+    }
 }
 ```
 When run, the assetbuilder would now
