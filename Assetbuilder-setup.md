@@ -113,7 +113,7 @@ python3 -m pip install -r requirements.txt --user
 
 You can now create a batch file to easily run the assetbuilder.
 ```bat
-python3 ./assetbuilder/cli.py --path ./../ --threads 1 %*
+python3 ./assetbuilder/cli.py --threads 1 %*
 pause
 ```
 
