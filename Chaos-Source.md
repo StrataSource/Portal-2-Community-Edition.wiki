@@ -1,3 +1,0 @@
-The 'Chaos Source' source engine branch is an internal shared code base made to be branched off for all Chaos Initiative source engine products. Chaos Source is based off CS:GO with all CS:GO specific game code removed and the engine code cleaned up. It's basically CS:GO's engine without CS:GO.
-
-The branch is closed source due to the licensed CS:GO code. The only game currently implementing chaos source is Portal 2: Community Edition.
