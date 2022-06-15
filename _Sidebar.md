@@ -3,7 +3,6 @@
 
 * [[Gameinfo]]
 * [[Mounts]]
-* [[Modding]]
 
 </details>
 <details><summary>Panorama</summary>
