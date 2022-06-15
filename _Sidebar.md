@@ -1,9 +1,9 @@
 ### [[Home]]
 <details><summary>Modding</summary>
 
-* [[Chaos Source]]  
-* [[Mod creation]]  
-* [[Assetbuilder setup]]  
+* [[Gameinfo]]
+* [[Mounts]]
+* [[Modding]]
 
 </details>
 <details><summary>Panorama</summary>
