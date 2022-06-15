@@ -6,10 +6,18 @@
 * [[Assetbuilder setup]]  
 
 </details>
+<details><summary>Panorama</summary>
 
 
-<details><summary>Scripting</summary>
+* [[Using Panorama]]
+* [[VScript Integration]]
 
-* [[Scripting]]  
+</details>
+<details><summary>Reference</summary>
+
+* [[BSP Support]]
+* [[Launch Options]]
+* [[Sound Operators]]
+* [[VScript API]]
 
 </details>
