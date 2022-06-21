@@ -10,6 +10,9 @@
 
 * [[Using Panorama]]
 * [[VScript Integration]]
+* [[Panorama CSS Properties]]
+* [[Panorama JS API]]
+* [[Panorama Events]]
 
 </details>
 <details><summary>Reference</summary>
