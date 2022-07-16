@@ -21,5 +21,6 @@
 * [[Launch Options]]
 * [[Sound Operators]]
 * [[VScript API]]
+* [[MDLCompile/StudioMDL Script Commands]]
 
 </details>
