@@ -35,7 +35,7 @@ Generated using `dump_panorama_js_scopes markdown` in-game.
 | `PlaySoundEvent` | `void $.PlaySoundEvent( js_raw_arg  )` | $.PlaySoundEvent(str).  Plays the named sound event. |
 | `RegisterEventHandler` | `void $.RegisterEventHandler( js_raw_arg  )` | Register an event handler |
 | `RegisterForUnhandledEvent` | `void $.RegisterForUnhandledEvent( js_raw_arg  )` | Register a handler for an event that is not otherwise handled |
-| `RegisterKeyBind` | `void $.RegisterKeyBind( js_raw_arg  )` | Register a key binding |
+| `RegisterKeyBind` | `void $.RegisterKeyBind( string panelOrInputContext, string keys, callback )` | Register a key binding. `panelOrInputContext` is the panel or input context to bind on, this may be empty string if the binding is global. `keys` is a comma separated list of keys to bind. |
 | `removeItem` | `void $.removeItem( cstring keyName )` | $.persistentStorage.removeItem(keyName).  When passed a key name, will remove that key from the storage. |
 | `Schedule` | `void $.Schedule( js_raw_arg  )` | Schedule a function to be called later |
 | `setItem` | `void $.setItem( cstring keyName, cstring keyValue )` | $.persistentStorage.setItem(keyName, keyValue).  When passed a key name and value, will add that key to the storage, or update that key's value if it already exists. |
