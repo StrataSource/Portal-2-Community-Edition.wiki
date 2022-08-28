@@ -24,3 +24,22 @@
 * [[MDLCompile/StudioMDL Script Commands]]
 
 </details>
+
+<details><summary>Utils</summary>
+
+* [[bspzip]]
+* [[captioncompiler]]
+* [[dmxconvert]]
+* [[fbx2dmx]]
+* [[kv3t]]
+* [[mdlinfo]]
+* [[studiomdl]]
+* [[vrad]]
+* [[vbsp]]
+* [[vvis]]
+* [[vfont]]
+* [[vpk]]
+* [[vtex]]
+* [[vice]]
+
+</details>
